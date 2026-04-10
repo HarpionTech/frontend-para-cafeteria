@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grão Nobre — Cafeteria Artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="nav">
+    <a href="#inicio" class="logo">Grão <em>Nobre</em></a>
+    <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#processo">Processo</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="#contato" class="nav-cta">Reservar Mesa</a>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span>
+    </button>
+</nav>
+
+<!-- MENU MOBILE -->
+<div class="drawer" id="drawer">
+    <nav class="drawer-nav">
+        <a href="#sobre"       class="drawer-link">Sobre</a>
+        <a href="#cardapio"    class="drawer-link">Cardápio</a>
+        <a href="#processo"    class="drawer-link">Processo</a>
+        <a href="#depoimentos" class="drawer-link">Depoimentos</a>
+        <a href="#contato"     class="drawer-link">Contato</a>
+        <a href="#contato" class="btn-amber drawer-cta">Reservar Mesa</a>
+    </nav>
+</div>
+<div class="drawer-overlay" id="drawer-overlay"></div>
+
+<!-- ====== HERO ====== -->
+<section id="inicio" class="hero">
+    <div class="hero-left">
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-text">
+            <span class="eyebrow">Cafeteria Artesanal · Desde 2018</span>
+            <h1>A Arte<br><em>do Café</em></h1>
+            <p>Cada xícara conta uma história. Grãos selecionados, torra artesanal e a paixão por transformar momentos simples em experiências inesquecíveis.</p>
+            <div class="hero-actions">
+                <a href="#cardapio" class="btn-amber">Ver Cardápio</a>
+                <a href="#sobre"    class="btn-ghost">Nossa História</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint" aria-label="Rolar para baixo">
+            <div class="scroll-line"></div>
+            <span>Rolar</span>
+        </div>
+    </div>
+    <div class="hero-right" aria-hidden="true">
+        <div class="hero-img-wrap">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1000&h=1400&fit=crop"
+                 alt="Barista preparando café artesanal com técnica apurada">
+            <div class="hero-img-caption">
+                <span>Barista Certificado</span>
+                <strong>Técnica &amp; Paixão</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== MANIFESTO ====== -->
+<section class="manifesto">
+    <div class="manifesto-inner reveal">
+        <p>"O café é mais que uma bebida.<br><em>É um ritual. Uma pausa. Uma conexão."</em></p>
+    </div>
+</section>
+
+<!-- ====== SOBRE ====== -->
+<section id="sobre" class="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-media reveal-left">
+                <div class="about-img-frame">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&h=1000&fit=crop"
+                         alt="Seleção de grãos especiais de café" loading="lazy">
+                    <div class="about-float-tag">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                        </svg>
+                        <div>
+                            <strong>Torra Artesanal</strong>
+                            <small>Pequenos lotes diários</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-bg-num" aria-hidden="true">01</div>
+            </div>
+
+            <div class="about-content reveal-right">
+                <span class="section-eyebrow">Nossa História</span>
+                <h2>Tradição em<br>cada gole</h2>
+                <div class="divider-line"></div>
+                <p>Na Grão Nobre, cada detalhe é pensado para oferecer a melhor experiência. Trabalhamos diretamente com produtores locais, selecionando os melhores grãos de origem única nas regiões de Minas Gerais, São Paulo e Espírito Santo.</p>
+                <p>Nossa torra é feita em pequenos lotes, garantindo frescor e sabor incomparáveis. Acreditamos que café é mais que uma bebida — é uma cultura, um ritual, um momento de conexão genuína.</p>
+                <div class="stats-row">
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-n" data-target="12">0</span><span class="stat-unit">+</span></div>
+                        <small>Origens de Grão</small>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-n" data-target="5000">0</span></div>
+                        <small>Clientes Fiéis</small>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-n" data-target="8">0</span></div>
+                        <small>Prêmios Nacionais</small>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-n" data-target="6">0</span></div>
+                        <small>Anos de História</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== CARDÁPIO ====== -->
+<section id="cardapio" class="menu-section">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-eyebrow">Nosso Cardápio</span>
+            <h2>Bebidas Especiais</h2>
+            <p>Cada bebida é uma obra de arte preparada com ingredientes premium e técnica apurada por nossos baristas certificados.</p>
+        </div>
+
+        <div class="menu-grid">
+            <article class="menu-card reveal">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&h=420&fit=crop"
+                         alt="Espresso Clássico" loading="lazy">
+                    <span class="menu-badge">Popular</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Espresso Clássico</h3>
+                        <span class="menu-price">R$ 9,90</span>
+                    </div>
+                    <p>Shot duplo extraído dos nossos grãos especiais, com crema perfeita e aroma inconfundível.</p>
+                </div>
+            </article>
+
+            <article class="menu-card reveal">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&h=420&fit=crop"
+                         alt="Cappuccino Nobre" loading="lazy">
+                    <span class="menu-badge">Favorito</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Cappuccino Nobre</h3>
+                        <span class="menu-price">R$ 14,90</span>
+                    </div>
+                    <p>Espresso, leite vaporizado e espuma aveludada, finalizado com canela artesanal da Serra Gaúcha.</p>
+                </div>
+            </article>
+
+            <article class="menu-card reveal">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=600&h=420&fit=crop"
+                         alt="Mocha Especial" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Mocha Especial</h3>
+                        <span class="menu-price">R$ 16,90</span>
+                    </div>
+                    <p>A combinação perfeita de espresso encorpado, chocolate belga 70% e leite cremoso.</p>
+                </div>
+            </article>
+
+            <article class="menu-card reveal">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=420&fit=crop"
+                         alt="Cold Brew" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Cold Brew</h3>
+                        <span class="menu-price">R$ 13,90</span>
+                    </div>
+                    <p>Café extraído a frio por 24 horas para máximo sabor, suave e refrescante nos dias quentes.</p>
+                </div>
+            </article>
+
+            <article class="menu-card reveal">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600&h=420&fit=crop"
+                         alt="Matcha Latte" loading="lazy">
+                    <span class="menu-badge">Novo</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Matcha Latte</h3>
+                        <span class="menu-price">R$ 15,90</span>
+                    </div>
+                    <p>Matcha premium japonês ceremonial com leite vaporizado e toque de mel orgânico.</p>
+                </div>
+            </article>
+
+            <article class="menu-card reveal">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&h=420&fit=crop"
+                         alt="Affogato" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Affogato</h3>
+                        <span class="menu-price">R$ 18,90</span>
+                    </div>
+                    <p>Gelato artesanal de baunilha Madagascar afogado em shot de espresso quente.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ====== PROCESSO ====== -->
+<section id="processo" class="processo">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-eyebrow" style="color:var(--sand)">Nosso Ritual</span>
+            <h2 style="color:var(--text-light)">Do Grão à Xícara</h2>
+            <p style="color:var(--mist)">Cada etapa é cuidada com obsessão para que cada gole seja perfeito.</p>
+        </div>
+    </div>
+    <div class="processo-track">
+        <div class="processo-card reveal">
+            <span class="processo-num" aria-hidden="true">01</span>
+            <div class="processo-img">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=780&fit=crop"
+                     alt="Seleção dos grãos" loading="lazy">
+            </div>
+            <div class="processo-info">
+                <h4>Seleção</h4>
+                <p>Grãos de origem única, colhidos na maturação ideal</p>
+            </div>
+        </div>
+        <div class="processo-card reveal">
+            <span class="processo-num" aria-hidden="true">02</span>
+            <div class="processo-img">
+                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&h=780&fit=crop"
+                     alt="Torra artesanal" loading="lazy">
+            </div>
+            <div class="processo-info">
+                <h4>Torra</h4>
+                <p>Lotes pequenos, controle total da temperatura e cor</p>
+            </div>
+        </div>
+        <div class="processo-card reveal">
+            <span class="processo-num" aria-hidden="true">03</span>
+            <div class="processo-img">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=780&fit=crop"
+                     alt="Moagem na hora" loading="lazy">
+            </div>
+            <div class="processo-info">
+                <h4>Moagem</h4>
+                <p>Pó fresco na hora do pedido, granulometria ideal</p>
+            </div>
+        </div>
+        <div class="processo-card reveal">
+            <span class="processo-num" aria-hidden="true">04</span>
+            <div class="processo-img">
+                <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=600&h=780&fit=crop"
+                     alt="Extração precisa" loading="lazy">
+            </div>
+            <div class="processo-info">
+                <h4>Extração</h4>
+                <p>Pressão e temperatura calibradas para cada método</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== DEPOIMENTOS ====== -->
+<section id="depoimentos" class="testimonials">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-eyebrow">O Que Dizem</span>
+            <h2>Experiências Reais</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial reveal">
+                <div class="t-quote" aria-hidden="true">"</div>
+                <p>O melhor espresso que já tomei em toda a minha vida. A crema é perfeita, o aroma te transporta para outra dimensão. Venho todos os dias antes do trabalho.</p>
+                <div class="t-author">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                         alt="Carlos Mendes" loading="lazy">
+                    <div>
+                        <strong>Carlos Mendes</strong>
+                        <small>Frequentador há 4 anos</small>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial reveal">
+                <div class="t-quote" aria-hidden="true">"</div>
+                <p>O Cappuccino Nobre mudou minha relação com o café. A canela artesanal faz toda a diferença. O ambiente é aconchegante e os baristas são apaixonados pelo que fazem.</p>
+                <div class="t-author">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b513?w=100&h=100&fit=crop&crop=face"
+                         alt="Ana Rodrigues" loading="lazy">
+                    <div>
+                        <strong>Ana Rodrigues</strong>
+                        <small>Barista entusiasta</small>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial reveal">
+                <div class="t-quote" aria-hidden="true">"</div>
+                <p>Trabalho perto daqui e o Grão Nobre virou meu segundo escritório. O Cold Brew é incrivelmente refrescante e o ambiente perfeito para concentrar.</p>
+                <div class="t-author">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+                         alt="Pedro Alves" loading="lazy">
+                    <div>
+                        <strong>Pedro Alves</strong>
+                        <small>Designer freelancer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== CONTATO ====== -->
+<section id="contato" class="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info reveal-left">
+                <span class="section-eyebrow" style="color:var(--sand)">Fale Conosco</span>
+                <h2>Visite-nos ou<br>envie uma mensagem</h2>
+                <div class="divider-line"></div>
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="c-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <strong>Endereço</strong>
+                            <span>Rua das Flores, 142 — Centro</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="c-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <strong>Horário</strong>
+                            <span>Seg–Sex 7h–20h · Sáb–Dom 8h–18h</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="c-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.77 1.3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.04a16 16 0 0 0 6.29 6.29l1.1-1.1a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <strong>Telefone</strong>
+                            <span>(11) 9 8765-4321</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="c-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </div>
+                        <div>
+                            <strong>E-mail</strong>
+                            <span>contato@graonobre.com.br</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap reveal-right">
+                <form class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" placeholder="Seu nome completo" autocomplete="name">
+                        </div>
+                        <div class="form-field">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="seu@email.com" autocomplete="email">
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" placeholder="Como podemos ajudar?">
+                    </div>
+                    <div class="form-field">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-amber form-submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo">Grão <em>Nobre</em></a>
+                <p>Cafeteria artesanal apaixonada pelo café desde 2018. Cada xícara, uma experiência.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="WhatsApp">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h5>Navegação</h5>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#processo">Processo</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h5>Horário</h5>
+                <ul>
+                    <li><span>Seg – Sex</span><strong>7h – 20h</strong></li>
+                    <li><span>Sábado</span><strong>8h – 18h</strong></li>
+                    <li><span>Domingo</span><strong>8h – 18h</strong></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Grão Nobre. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+// ── NAVBAR
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// ── MENU MOBILE (DRAWER)
+const hamburger = document.getElementById('hamburger');
+const drawer    = document.getElementById('drawer');
+const overlay   = document.getElementById('drawer-overlay');
+
+function setDrawer(open) {
+    hamburger.classList.toggle('open', open);
+    drawer.classList.toggle('open', open);
+    overlay.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+}
+
+hamburger.addEventListener('click', () => setDrawer(!drawer.classList.contains('open')));
+overlay.addEventListener('click', () => setDrawer(false));
+document.querySelectorAll('.drawer-link, .drawer-cta').forEach(l =>
+    l.addEventListener('click', () => setDrawer(false))
+);
+
+// ── SCROLL REVEAL
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            revealObserver.unobserve(e.target);
+        }
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el =>
+    revealObserver.observe(el)
+);
+
+// ── CONTADOR ANIMADO
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el     = e.target;
+        const target = parseInt(el.dataset.target);
+        const dur    = 1600;
+        const start  = performance.now();
+        const tick   = (now) => {
+            const t = Math.min((now - start) / dur, 1);
+            const eased = 1 - Math.pow(1 - t, 3);
+            el.textContent = Math.round(eased * target).toLocaleString('pt-BR');
+            if (t < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        counterObserver.unobserve(el);
+    });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.stat-n').forEach(el => counterObserver.observe(el));
+
+// ── SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+
+// ── FORMULÁRIO
+const form = document.querySelector('.contact-form');
+if (form) {
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        const btn = form.querySelector('.form-submit');
+        const orig = btn.textContent;
+        btn.textContent = 'Mensagem enviada!';
+        btn.style.background = '#5a8a5a';
+        setTimeout(() => {
+            btn.textContent = orig;
+            btn.style.background = '';
+            form.reset();
+        }, 3000);
+    });
+}
+</script>
+</body>
+</html>
